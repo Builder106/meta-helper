@@ -1,7 +1,7 @@
 plugins {
     java
     jacoco
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
 }
 
 group = "com.metahelper"
@@ -24,13 +24,13 @@ repositories {
 }
 
 dependencies {
-    implementation(platform("org.springframework.boot:spring-boot-dependencies:4.2.0"))
+    implementation(platform("org.springframework.boot:spring-boot-dependencies:4.2.1"))
     implementation("org.springframework.boot:spring-boot-starter-jackson")
     implementation("org.springframework.boot:spring-boot-starter-webmvc")
-    implementation("com.microsoft.cognitiveservices.speech:client-sdk:1.53.1@jar")
-    compileOnly(platform("org.springframework.boot:spring-boot-dependencies:4.2.0"))
+    implementation("com.microsoft.cognitiveservices.speech:client-sdk:1.53.2@jar")
+    compileOnly(platform("org.springframework.boot:spring-boot-dependencies:4.2.1"))
     compileOnly("org.projectlombok:lombok")
-    annotationProcessor(platform("org.springframework.boot:spring-boot-dependencies:4.2.0"))
+    annotationProcessor(platform("org.springframework.boot:spring-boot-dependencies:4.2.1"))
     annotationProcessor("org.projectlombok:lombok")
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation("org.springframework.boot:spring-boot-starter-webmvc-test")
